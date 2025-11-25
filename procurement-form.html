@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karbu forms</title>
+</head>
+<body>
+    <header>
+    </header>
+
+        <form action="/submit-procurement" method="POST">
+                
+
+                    <label for="supplier-name">Supplier Name <span style="color: red;">*</span></label>
+                    <input type="text" id="supplier-name" name="supplier_name" placeholder="E.g., Tech Distributors Ltd" required>
+                
+                    <label for="supplier-contact">Supplier Contact <span style="color: red;">*</span></label>
+                    <input type="tel" id="supplier-contact" name="supplier_contact" placeholder="E.g., +25677xxxxxxx" required>
+                
+                
+                    <label for="purchase-date">Purchase Date <span style="color: red;">*</span></label>
+                    <input type="date" id="purchase-date" name="purchase_date" required>
+             
+
+                    <label for="invoice-number">Invoice Number <span style="color: red;">*</span></label>
+                    <input type="text" id="invoice-number" name="invoice_number" placeholder="E.g., INV-2025-001" required>
+                
+                    <label for="invoice-number">Product Name<span style="color: red;">*</span></label>
+                    <input type="text" id="product-name" name="product name" placeholder=" " required>
+                    
+                    <label for="country">Product category:</label>
+                    <select id="" name="">
+                    <option value="">Select a category</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="furniture">Furniture</option>
+                    <option value="stationery">Stationery</option>
+                    <option value="groceries">Groceries</option>
+                    <option value="other">Other</option>
+                    </select>
+
+                    <label for="quantity">Quantity<span style="color: red;">*</span></label>
+                    <input type="text" id="Quantity" name="Quantity" placeholder="" required>
+            
+                    <label for="unit-price">Unit Price<span style="color: red;">*</span></label>
+                    <input type="text" id="unit-price" name="unit price" placeholder="" required step="0.01">
+
+                    <label for="total-amount">Total amount<span style="color: red;">*</span></label>
+                    <input type="text" id="total-amount" name="Total amount" placeholder="" required readonly="true" disabled="true">
+           
+                    <label>Payment method:</label>
+                    <input type="radio" id="cash" name="payment-method" value="cash">
+                    <label for="male">Cash</label>
+                    <input type="radio" id="female" name="payment-method" value="mobile-money">
+                    <label for="female">Mobile Money</label>
+                    <input type="radio" id="female" name="payment-method" value="bank-transfer">
+                    <label for="female">Bank Transfer</label>
+                    <input type="radio" id="female" name="payment-method" value="credit">
+                    <label for="female">Credit</label>
+
+                    <label>Payment status:</label>
+                    <input type="radio" id="male" name="payment-status" value="paid">
+                    <label for="male">Paid</label>
+                    <input type="radio" id="female" name="payment-status" value="pending">
+                    <label for="female">Pending</label>
+                    <input type="radio" id="female" name="payment-status" value="partial">
+                    <label for="female">Partial</label>
+
+                    <label for="purchase-date">Delivery Date<span style="color: red;">*</span></label>
+                    <input type="date" id="deliver-date" name="delivery-date" required>
+
+                    <label for="notes">Notes/Description:</label>
+                    <textarea id="message" name="notes" rows="5" cols="40"
+                    placeholder="Enter some notes"></textarea required>
+
+                    <label for="file">Choose file:</label>
+                    <input type="file" id="file" name="file" multiple required>
+
+                <button type="submit" class="submit-btn">Submit Procurement</button>
+                <button type="reset" class="reset-btn">Reset Form</button>
+           
+        </form>
+    </div>
+</body>
+</html>
